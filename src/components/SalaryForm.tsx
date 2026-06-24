@@ -128,6 +128,7 @@ export default function SalaryForm({
               placeholder="Example: 30"
               suffix="%"
               allowNegative
+              allowDecimal
             />
           )}
 
